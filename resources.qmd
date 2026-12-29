@@ -10,6 +10,7 @@ Below are a list of resources developed to introduce trainees to a variety of me
 ### Getting Started
 -   [Data Formatting](/resources/data_formatting.qmd)
 -   [Developing a Research Proposal](/resources/research_proposal.qmd)
+-   [How to do literature search](/resources/literature_search.qmd)
 -   [Sample Size Calculator](/resources/sample_size_calculator.qmd)
 :::
 
@@ -33,7 +34,6 @@ Below are a list of resources developed to introduce trainees to a variety of me
 -   [Retrospective Chart Review](/resources/study_chart_review.qmd)
 -   [Pilot Studies](/resources/study_pilot_studies.qmd)
 -   [Case Reports](/resources/study_case_reports.qmd)
--   [Systematic Reviews](/resources/study_systematic_reviews.qmd)
 :::
 :::
 

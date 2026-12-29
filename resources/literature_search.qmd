@@ -1,0 +1,485 @@
+---
+title: 'How to do literature search'
+---
+
+Doing a literature search is an important part of developing a research question, understanding what is already known, identifying gaps, and informing evidence-based decisions.
+
+This tutorial walks through the process of conducting a literature search, from exploring a topic and refining a research question to developing a search strategy and identifying relevant studies. It also introduces the additional rigour required for a systematic review.
+
+
+## Literature research is a continuum
+
+There are different levels of rigour when searching and reviewing the literature. The appropriate approach depends on the purpose of the research.
+
+
+:::: {.boxes}
+::: {.box}
+
+### 1. Initial search
+<br>
+<small>
+**Goal:** Get oriented and learn enough to ask a good question.
+<br><br>
+Typically used to explore an unfamiliar topic, understand key concepts, identify relevant research and scope an idea.
+</small>
+:::
+
+::: {.box}
+### 2. Structured search
+<small> 
+**Goal:** Answer a focused question using a transparent and reproducible search.
+<br><br>
+Typically used to inform research proposals, grant applications and manuscripts by identifying relevant studies, establishing what is already known, and situating new research within the existing evidence.
+</small>
+
+:::
+
+::: {.box}
+### 3. Systematic review
+<small>
+**Goal:** Identify, appraise and synthesize all eligible evidence relevant to a specific question.
+<br><br>
+Typically used to establish the state of evidence, inform important decisions and publish a comprehensive synthesis.
+</small>
+:::
+::::
+
+More rigour generally means more time, more people, more documentation and greater reproducibility.
+
+Each approach serves a different purpose, and the levels build on one another. An initial search can provide the foundation for a structured search, which can be expanded into a systematic review when needed.
+
+
+
+
+## Level 1: Initial Search
+
+The purpose of an initial search is to get familiar with a topic without investing significant time in developing a comprehensive search strategy.
+
+
+### Google scholar 
+Google Scholar is a useful starting point for exploring academic literature.
+
+Some practical tips:
+
+- Start with broad search terms that describe your topic.
+- Try different combinations of keywords.
+- Look at the most relevant and highly cited articles.
+- Use the date filter to identify more recent research.
+- Look for review articles that summarize the existing literature.
+- Use *Cited by* to find more recent articles referencing a relevant paper.
+- Examine the reference lists of relevant articles to identify earlier research.
+
+Don't just read the first few search results. Look for review papers and foundational articles that help you understand the broader research landscape.
+
+
+### Using LLMs to explore a topic
+
+Large Language Models (LLMs; e.g., ChatGPT, Copilot, Claude) can also be used as a search tool to identify potentially relevant academic literature. Rather than entering keywords into a search engine, you can ask questions in natural language and request references related to your topic.
+
+**Example prompts:**
+<i>
+
+> Find academic research examining the relationship between [X] and [Y]. Provide references and links to the original publications.
+
+> Identify research on [topic] involving [specific population]. Include relevant studies from the past 10 years.
+
+> Find other academic papers that examine similar questions to this article: [insert article title or DOI].
+
+</i>
+
+::: {.callout-important}
+LLMs can be useful for discovering potentially relevant literature, but they are not a substitute for academic search databases. Their coverage may be incomplete, and they can generate references that are inaccurate or do not exist.
+
+Treat LLMs as another way to find literature, not as an authority on what the research says. They can help point you towards useful sources, but you remain responsible for evaluating the evidence.
+:::
+
+
+### What should you have at the end?
+
+After an initial search, you should ideally have:
+
+- A basic understanding of the topic.
+- A list of potentially relevant articles.
+- An understanding of the terminology researchers use.
+- An initial sense of what is already known and what remains unclear.
+- A more focused research question.
+
+These outputs provide the foundation for a more structured literature search.
+
+
+## Level 2: Structured search
+
+A structured search builds on what you learned during the initial search. You should now have a better understanding of the topic, the terminology used in the literature, and the types of studies that may be relevant.
+
+The next step is to turn this initial understanding into a focused research question and a planned search strategy. This makes the search more transparent, consistent and reproducible.
+
+A structured search generally involves:
+
+1. Defining the research question using PICOS.
+2. Identify appropriate databases.
+3. Developing and refining the search strategy.
+4. Run the search in relevant databases.
+5. Screen and select studies.
+6. Identifying additional studies through citation tracking.
+7. Documenting the search.
+
+
+::: {.callout-note}
+## How much is enough?
+
+The steps below describe a thorough structured search. For many grant applications and manuscripts, carrying out every step in full may not be realistic or necessary. Scale the search to your purpose, timeline and resources. A lighter version might include:
+
+- Two or three of the most relevant databases.
+- A focused set of keywords.
+- Citation tracking of only the most relevant articles.
+- A brief record of where, when and how you searched.
+
+Be transparent about what you did, do not describe it as a systematic review, and avoid firm claims such as "no studies exist." 
+:::
+
+
+### 1. Define your research question using PICOS  {#picos}
+
+Before developing a search strategy, you need to be clear about exactly what you are looking for.
+
+PICOS is a framework that breaks a research question into five parts: **P**opulation, **I**ntervention (or Exposure), **C**omparator, **O**utcome and **S**tudy design. Defining each one turns a broad interest into specific concepts that guide your search and establish which studies are relevant.
+
+Not every element needs to go into the search itself. Comparators, for instance, are often easier to apply when screening studies. Likewise, Study design is not often used in the search unless you need to narrow the results further.
+
+::: {.callout-tip}
+# Example research question
+
+What is the impact of psychological interventions on the quality of life and mental health of children with neurological and neurodevelopmental disorders?
+:::
+
+
+*Example PICOS for our research question*
+
+| Component | Description | Example |
+|:---|:-----|:------|
+| **P – Population** | Who are you interested in studying? | Children with neurological and neurodevelopmental disorders (NNDDs) |
+| **I – Intervention** <br> or *Exposure* | What intervention or exposure are you interested in? | Psychological interventions |
+| **C – Comparison** | What are you comparing the intervention against? | Usual care, no intervention, waitlist, or another intervention |
+| **O – Outcomes** | What outcomes are you interested in? | Quality of life, anxiety, depressive symptoms, behaviour problems, self-efficacy and resilience |
+| **S – Study design** | What types of studies will you include? | Randomized controlled trials and other intervention studies |
+
+
+
+
+### 2. Identify appropriate databases {#databases}
+
+Different databases index different journals and disciplines. Searching multiple databases increases the likelihood of identifying relevant research that may not appear in a single database.
+
+The databases you select should reflect the topic and the types of studies you are looking for.
+
+Common academic databases include:
+
+- **MEDLINE / PubMed** for medicine, health and clinical research
+- **EMBASE** for biomedical, pharmaceutical and clinical research
+- **PsycINFO** for psychology, mental health and behavioural research
+- **CINAHL** for nursing and allied health research
+- **Scopus** for broad multidisciplinary research
+- **Web of Science** for broad multidisciplinary research and citation tracking
+- **CENTRAL** for controlled trials and intervention research
+
+
+::: {.callout-note}
+# Note
+You do not necessarily need to search every available database. Select databases that provide complementary coverage of your topic.
+:::
+
+
+
+For our example, we will select:
+
+- MEDLINE: Medical and clinical research.
+- EMBASE: Biomedical and clinical research.
+- PsycINFO: Psychology and mental health.
+- CENTRAL: Controlled intervention trials.
+
+
+
+### 3. Developing and refining the search strategy {#search-strategy}
+
+Once you have defined your research question, the next step is to identify the search terms associated with each PICOS component.
+
+From your initial search, you should already have encountered relevant articles and become familiar with some of the terminology researchers use.
+
+For each component of the PICOS, think about:
+
+- Different words used to describe the same concept.
+- Alternative spellings and abbreviations.
+- Broader and narrower terms.
+- Specific terminology used in relevant academic articles.
+
+
+#### **3.1 Keywords**
+
+Keyword searching uses words and phrases that appear in the title, abstract or other searchable fields of an article (such as the keywords section).
+
+Authors describe ideas differently, so list synonyms for each PICOS concept, then expand and combine them as follows.
+
+**Capture variations in wording:**
+
+- **Truncation (`*`):** Captures different word endings. For example, `behavio*` captures behaviour, behavioral and behavioural.
+- **Wildcards (`?`):** Replaces a character. For example, `wom?n` captures woman and women.
+- **Phrase searching (`" "`):** Searches for an exact phrase. For example, `"quality of life"`.
+
+**Combine your terms**, using these 'Boolean operators':
+
+- **OR:** Broadens the search by including any of the specified terms. Used to combine related keywords.
+- **AND:** Narrows the search by requiring articles to contain both concepts.
+- **NOT:** Excludes articles containing a particular term.
+
+
+
+<br>
+
+*Example: Keywords for our research question:*
+
+| Construct | Keywords |
+|:---|:-----------|
+| **Children** | `child* OR pediatric OR paediatric OR adoles* OR teen*` |
+| **Neurological and neurodevelopmental disorders (NNDDs)** | `epilepsy OR cerebral palsy OR brain injury OR stroke OR autism spectrum disorder OR autism OR ASD OR intellectual disability OR attention deficit hyperactivity disorder OR ADHD OR learning disorder OR communication disorder` |
+| **Intervention** | `behavio* treatment OR behavio* intervention OR behavio* therapy OR psychotherapy OR psychological treatment OR psychological intervention OR psychological therapy OR cognitive behavio* therapy OR cognitive-behavio* therapy OR mindfulness OR education* intervention OR psychoeducation* OR self-management OR non-pharma* intervention OR non-pharma* treatment` |
+| **Outcomes** | `quality of life OR depression OR anxiety OR internalizing OR externalizing OR behaviour problem OR behavior problem OR self-efficacy OR resilience OR resilient` |
+| **Study design** | `randomized control* trial OR randomized trial OR non-randomized control* trial OR quasi experiment* OR quasi-experiment*` |
+
+<br>
+
+#### **3.2 Subject headings**
+
+In addition to keywords, academic databases use standardized subject headings to categorize articles by topic. 
+
+For example, MEDLINE/Pubmed uses Medical Subject Headings (MeSH). These controlled vocabularies help identify relevant articles even when authors use different words to describe the same concept.
+
+Unlike keywords, subject headings are database-specific. Therefore, the appropriate subject headings need to be identified separately for each database.
+
+**How to identify subject headings** (the next section shows a step-by-step example):
+
+1. Find relevant articles identified during your initial search.
+2. Open the article records in the database.
+3. Examine the assigned subject headings.
+4. Identify headings corresponding to your PICOS concepts.
+5. Incorporate relevant headings into your search strategy.
+
+
+You can also search for MEDLINE/Pubmed MeSH terms directly on their website: 
+![](/resources/files/literature_search/Slide12.JPG) <br> 
+
+
+
+<br> 
+
+*Example: Subject headings for our research question*
+
+| Construct | MEDLINE (MeSH) | EMBASE (Emtree) |
+|:---|:--------|:--------|
+| **Children** | `exp child/ OR exp Adolescent/` | `exp child/ OR adolescent/` |
+| **NNDDs** | `exp Neurodevelopmental Disorders/ OR exp Brain Diseases/` | `exp brain disease/ OR exp autism/ OR exp attention deficit disorder/ OR exp intellectual impairment/ OR exp learning disorder/ OR exp communication disorder/` |
+| **Intervention** | `exp Psychotherapy/ OR exp Patient Education as Topic/ OR exp self-management/ OR exp Mind-Body Therapies/` | `exp psychotherapy/ OR exp health education/` |
+| **Outcome** | `exp Quality of Life/ OR exp depression/ OR exp anxiety/ OR exp self efficacy/ OR exp Resilience, Psychological/ OR exp Problem Behavior/` | `exp Quality of Life/ OR exp depression/ OR exp anxiety/ OR exp psychological resilience/ OR exp Problem Behavior/` |
+| **Study design** | `exp Randomized Controlled Trial/ OR Non-Randomized Controlled Trials as Topic` | `exp Randomized Controlled Trial/ OR exp quasi experimental study/` |
+
+*Note: The `exp` notation indicates an exploded subject heading, meaning that narrower terms within the subject-heading hierarchy are also included. Search syntax varies across databases.*
+
+
+### 4. Run the search in relevant databases  {#run-search}
+
+1. Visit your institution's library, and navigate to the list of databases. We will start with MEDLINE/Pubmed:
+![](/resources/files/literature_search/Slide1.JPG) <br> 
+
+2. Begin your search, inserting the first set of key words.
+![](/resources/files/literature_search/Slide2.JPG) <br> 
+
+3. Now search for the corresponding subject heading. 
+![](/resources/files/literature_search/Slide3.JPG) <br> 
+
+4. Identify the relevant subject headings.
+![](/resources/files/literature_search/Slide4.JPG) <br> 
+
+5. Select the relevant subject heading. Select *Explode* to include the more specific terms nested under that heading in the hierarchy. Then click Continue.
+![](/resources/files/literature_search/Slide5.JPG) <br> 
+
+6. Add other subject headings. Then combine the searches from the keywords and subject headings; select the boxes and press "OR".
+![](/resources/files/literature_search/Slide6.JPG) <br> 
+
+7. New search results appear. 
+![](/resources/files/literature_search/Slide7.JPG) <br> 
+
+8. Repeat the process to search for additional sets of keywords and subject headings. Then combine the results of the different sets of searches using "AND".
+![](/resources/files/literature_search/Slide8.JPG) <br> 
+
+9. If appropriate, the search can be further refined by including terms related to the study design and by restricting the publication years. Doing so, gives a total of 793 articles. 
+![](/resources/files/literature_search/Slide9.JPG) <br> 
+
+10. The identified articles are listed below. You can review and access each article. Importantly, you can also select *All* articles and *Export* the citations to reference manager software (such as EndNote, Zotero) 
+![](/resources/files/literature_search/Slide10.JPG) <br> 
+
+12. Repeat the process using different databases, e.g. EMBASE, CINAHL. 
+
+
+
+
+### 5. Screen and select studies {#screening}
+
+Once you have collected your search results, decide which studies are relevant. For a grant application or manuscript, you can scan the results, and download and read the most relevant papers. For a more rigorous search, work in three steps:
+
+1. **Remove duplicates** using software such as Zotero, EndNote or Covidence.
+2. **Screen titles and abstracts** against your PICOS criteria, removing clearly unrelated studies. If unsure, keep the study.
+3. **Screen full texts** to confirm each study meets all inclusion criteria. For example, a study of a psychological intervention in children with autism may not measure any of your outcomes of interest.
+
+
+
+### 6. Identify additional studies through citation tracking {#citation-tracking}
+
+Even when searching multiple databases, you may miss relevant studies. Citation tracking provides another way to identify research that may not have been captured by your search strategy. There are two main approaches:
+
+- **Backward citation tracking:** examine the reference lists of relevant articles to identify earlier research.
+  - For example, if you identify a relevant study examining cognitive behavioural therapy for children with autism, review its reference list to find other studies examining similar interventions or populations.
+- **Forward citation tracking:** identify newer articles that have cited a relevant study.
+  - For example, using Google Scholar's *Cited by* feature, you can identify more recent research that has referenced the original study.
+
+
+### 7. Document the search 
+
+Keep a record that would allow someone else to repeat your search:
+
+- The databases searched and the date of each search.
+- The search strategy for each database, including any limits (e.g., publication years).
+- The number of records found and studies included.
+
+
+
+
+
+## Level 3: Systematic review
+
+Systematic reviews address a specific research question by identifying and then combining all available evidence using explicit, systematic methods that are specified *a priori* to minimize bias. 
+
+A systematic review follows a defined process, with each stage documented and carried out using methods established in advance. The table below highlights how the expectations differ from a structured search.
+
+
+| | Structured search | Systematic review |
+|:---|:-------|:-------|
+| **Planning** | Planned research question and search strategy | Detailed written protocol, ideally registered |
+| **Searching** | Selected databases and citation tracking | Comprehensive search, including trial registries and grey literature |
+| **Screening** | Relevant articles assessed against predefined criteria | All records systematically screened by two independent reviewers |
+| **Appraisal** | Findings summarized and interpreted | Formal risk-of-bias assessment |
+| **Data extraction** | Relevant information extracted as needed | Systematic extraction by two independent reviewers |
+| **Synthesis** | Summary of relevant findings | Comprehensive synthesis, potentially including meta-analysis |
+
+<br>
+
+Importantly, the guide below is brief and reviewing the <a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current" target="_blank">Cochrane Handbook</a> and working with a librarian and statistician is highly advisable.
+
+### 1. Develop a study protocol
+
+Before starting, establish and document how the review will be conducted. The protocol should include:
+
+- Clearly stated objectives.
+- Predefined eligibility criteria. Avoid criteria that force the unnecessary exclusion of studies.
+- A systematic search strategy to identify all potential studies.
+- How the validity of included studies will be assessed.
+- The data to be collected (e.g., study details, patient demographics and outcomes).
+- How disagreements between reviewers will be resolved.
+
+Register your review at PROSPERO and/or publish your protocol. Changes to the protocol are sometimes necessary, but should be reported explicitly and should never be based on how they affect the results.
+
+
+### 2. Search for all eligible studies
+
+Build on the [search strategy](#search-strategy) used for a structured search, with these additional expectations:
+
+- **Work with a research librarian** to develop the strategy (strongly recommended).
+- **Prioritize sensitivity.** The goal is to find all eligible studies, even if this means screening many irrelevant records.
+- **Search all relevant databases**, not only a selected few.
+- **Look beyond published articles.** Search clinical trial and results registries and other sources of unpublished studies to reduce publication bias (the "file drawer problem").
+- **Apply [citation tracking](#citation-tracking) to every included study**, both backward and forward.
+
+
+
+### 3. Screen studies
+
+Follow the [screening steps](#screening) above, with these added requirements:
+
+* **Set the rules in advance.** Define your eligibility criteria and how to resolve disagreements in the protocol.
+* **Pilot the criteria.** Have reviewers screen a small sample together and clarify any unclear rules before starting.
+* **Screen independently.** Two reviewers should assess each record, resolving disagreements through discussion or a third reviewer. 
+* **Record every decision.** Note the main reason for excluding each full-text article.
+* **Report the flow of studies.** Use a PRISMA flow diagram to show how many records were identified, screened, excluded and included.
+
+Software such as *Covidence* helps manage this process.
+
+### 4. Extract data
+
+Two people should independently extract data using a standardized data extraction form developed in advance and based on the items specified in the protocol. This helps ensure information is collected consistently across studies. 
+
+Watch for multiple articles reporting on the same study, so that data are not counted twice. 
+
+Contact study authors about unclear or missing data.
+
+
+### 5. Assess risk of bias
+
+Study design and methods can introduce biases that affect how much confidence we can place in the findings. Two people should independently assess each study using a standardized tool appropriate to its design.
+
+Examples of risk-of-bias tools include:
+
+- RoB 2: For randomized controlled trials.
+- ROBINS-I: For non-randomized studies of interventions.
+- ROBINS-E: For studies of exposures.
+
+### 6. Synthesize and report
+
+Bring together the results of the included studies to answer the research question. The approach will depend on the types of studies identified, how similar they are, and the information they report.
+
+Two common approaches are:
+
+- **Narrative synthesis:** Organize and summarize findings across studies, identifying patterns, differences and gaps in the evidence.
+- **Meta-analysis:** Statistically combine results from multiple studies to estimate an overall effect.
+  - A meta-analysis is not always appropriate or possible. Studies may differ too much in their populations, interventions, outcomes or methods, or may not report results in a comparable way. In these cases, a narrative synthesis may be more appropriate.
+
+Present the findings using clear tables and figures, and interpret them in light of the risk-of-bias assessments. Consider how limitations in the available evidence affect the confidence that can be placed in the conclusions.
+
+
+
+
+## Key takeaways
+
+Literature research is not a one-size-fits-all process. The approach you choose should reflect what you need to learn, the purpose of the research, and the time and resources available.
+
+As a starting point:
+
+- **Exploring a new topic?** Start with an initial search to understand the field and refine your research question.
+- **Preparing a proposal or manuscript?** Conduct a structured search to identify and document relevant research.
+- **Seeking to establish the state of evidence?** Consider a systematic review to comprehensively identify, appraise and synthesize the available research.
+
+Regardless of the approach, the goal is the same: to understand what is already known, identify what remains unclear, and use the available evidence to inform your research.
+
+
+
+```{=html}
+<style>
+.boxes {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;     /* equal widths, any number of boxes */
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+.box {
+  background: #eef2f9;
+  border-radius: 24px;
+  padding: 1.25rem;
+  color: #222b3a;
+}
+.box:nth-child(even) { background: #e7f4f3; }
+
+@media (max-width: 700px) {   /* stack on narrow screens */
+  .boxes { grid-auto-flow: row; }
+}
+</style>
+```
+
+

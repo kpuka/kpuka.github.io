@@ -43,6 +43,8 @@ website:
               file: resources/data_formatting.qmd
             - text: "Research Proposal"
               file: resources/research_proposal.qmd
+            - text: "How to do literatur search"
+              file: resources/literature_search.qmd
             - text: "Sample Size Calculator"
               file: resources/sample_size_calculator.qmd
         - section: "R"
