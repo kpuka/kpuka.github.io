@@ -1,123 +1,127 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://kpuka.ca/research.html</loc>
-    <lastmod>2026-07-04T20:09:07.393Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kpuka.ca/index.html</loc>
-    <lastmod>2026-07-04T20:09:07.355Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kpuka.ca/about.html</loc>
-    <lastmod>2026-07-04T20:09:07.354Z</lastmod>
+    <loc>https://kpuka.ca/consulting.html</loc>
+    <lastmod>2026-12-29T19:25:05.242Z</lastmod>
   </url>
   <url>
     <loc>https://kpuka.ca/cv.html</loc>
-    <lastmod>2026-07-04T20:09:07.354Z</lastmod>
+    <lastmod>2026-12-29T19:25:05.242Z</lastmod>
   </url>
   <url>
-    <loc>https://kpuka.ca/resources/surveys_invitation.html</loc>
-    <lastmod>2026-07-04T20:09:07.566Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kpuka.ca/resources/regression_multilevel.html</loc>
-    <lastmod>2026-07-04T20:09:07.565Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kpuka.ca/resources/confounding.html</loc>
-    <lastmod>2026-07-04T20:09:07.393Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kpuka.ca/resources/rct_randomization.html</loc>
-    <lastmod>2026-07-04T20:09:07.565Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kpuka.ca/resources/r_intro.html</loc>
-    <lastmod>2026-07-04T20:09:07.564Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kpuka.ca/resources/rct_design.html</loc>
-    <lastmod>2026-07-04T20:09:07.564Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kpuka.ca/resources/study_systematic_reviews.html</loc>
-    <lastmod>2026-07-04T20:09:07.566Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kpuka.ca/resources/regression_linear.html</loc>
-    <lastmod>2026-07-04T20:09:07.565Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kpuka.ca/resources/research_proposal.html</loc>
-    <lastmod>2026-07-04T20:09:07.565Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kpuka.ca/resources/study_chart_review.html</loc>
-    <lastmod>2026-07-04T20:09:07.566Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kpuka.ca/resources/categorical_data.html</loc>
-    <lastmod>2026-07-04T20:09:07.393Z</lastmod>
+    <loc>https://kpuka.ca/research.html</loc>
+    <lastmod>2026-12-29T19:25:05.282Z</lastmod>
   </url>
   <url>
     <loc>https://kpuka.ca/resources/study_case_control.html</loc>
-    <lastmod>2026-07-04T20:09:07.566Z</lastmod>
+    <lastmod>2026-12-29T19:25:05.519Z</lastmod>
   </url>
   <url>
-    <loc>https://kpuka.ca/resources/study_pilot_studies.html</loc>
-    <lastmod>2026-07-04T20:09:07.566Z</lastmod>
+    <loc>https://kpuka.ca/resources/surveys_invitation.html</loc>
+    <lastmod>2026-12-29T19:25:05.519Z</lastmod>
   </url>
   <url>
     <loc>https://kpuka.ca/resources/inter_rater_reliability.html</loc>
-    <lastmod>2026-07-04T20:09:07.564Z</lastmod>
+    <lastmod>2026-12-29T19:25:05.516Z</lastmod>
   </url>
   <url>
-    <loc>https://kpuka.ca/resources/quarto_intro.html</loc>
-    <lastmod>2026-07-04T20:09:07.564Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kpuka.ca/resources/regression_logistic.html</loc>
-    <lastmod>2026-07-04T20:09:07.565Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kpuka.ca/resources/stat_clin_significance.html</loc>
-    <lastmod>2026-07-04T20:09:07.566Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kpuka.ca/resources/surveys_questions.html</loc>
-    <lastmod>2026-07-04T20:09:07.566Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kpuka.ca/resources/sample_size_calculator.html</loc>
-    <lastmod>2026-07-04T20:09:07.566Z</lastmod>
+    <loc>https://kpuka.ca/resources/regression_linear.html</loc>
+    <lastmod>2026-12-29T19:25:05.517Z</lastmod>
   </url>
   <url>
     <loc>https://kpuka.ca/resources/rct_other.html</loc>
-    <lastmod>2026-07-04T20:09:07.565Z</lastmod>
+    <lastmod>2026-12-29T19:25:05.517Z</lastmod>
   </url>
   <url>
-    <loc>https://kpuka.ca/resources/data_formatting.html</loc>
-    <lastmod>2026-07-04T20:09:07.393Z</lastmod>
+    <loc>https://kpuka.ca/resources/research_proposal.html</loc>
+    <lastmod>2026-12-29T19:25:05.519Z</lastmod>
   </url>
   <url>
     <loc>https://kpuka.ca/resources/regression_survival.html</loc>
-    <lastmod>2026-07-04T20:09:07.565Z</lastmod>
+    <lastmod>2026-12-29T19:25:05.517Z</lastmod>
   </url>
   <url>
-    <loc>https://kpuka.ca/resources/study_case_reports.html</loc>
-    <lastmod>2026-07-04T20:09:07.566Z</lastmod>
+    <loc>https://kpuka.ca/resources/study_systematic_reviews.html</loc>
+    <lastmod>2026-12-29T19:25:05.519Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kpuka.ca/resources/regression_logistic.html</loc>
+    <lastmod>2026-12-29T19:25:05.517Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kpuka.ca/resources/categorical_data.html</loc>
+    <lastmod>2026-12-29T19:25:05.282Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kpuka.ca/resources/r_intro.html</loc>
+    <lastmod>2026-12-29T19:25:05.517Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kpuka.ca/resources/sample_size_calculator.html</loc>
+    <lastmod>2026-12-29T19:25:05.519Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kpuka.ca/about.html</loc>
+    <lastmod>2026-12-29T19:25:05.242Z</lastmod>
   </url>
   <url>
     <loc>https://kpuka.ca/resources.html</loc>
-    <lastmod>2026-07-04T20:09:07.393Z</lastmod>
+    <lastmod>2026-12-29T19:25:05.282Z</lastmod>
   </url>
   <url>
     <loc>https://kpuka.ca/teaching.html</loc>
-    <lastmod>2026-07-04T20:09:07.566Z</lastmod>
+    <lastmod>2026-12-29T19:25:05.519Z</lastmod>
   </url>
   <url>
-    <loc>https://kpuka.ca/consulting.html</loc>
-    <lastmod>2026-07-04T20:09:07.354Z</lastmod>
+    <loc>https://kpuka.ca/resources/regression_multilevel.html</loc>
+    <lastmod>2026-12-29T19:25:05.517Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kpuka.ca/resources/literature_search.html</loc>
+    <lastmod>2026-12-29T19:25:05.517Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kpuka.ca/resources/confounding.html</loc>
+    <lastmod>2026-12-29T19:25:05.282Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kpuka.ca/resources/surveys_questions.html</loc>
+    <lastmod>2026-12-29T19:25:05.519Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kpuka.ca/resources/study_chart_review.html</loc>
+    <lastmod>2026-12-29T19:25:05.519Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kpuka.ca/resources/stat_clin_significance.html</loc>
+    <lastmod>2026-12-29T19:25:05.519Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kpuka.ca/resources/rct_randomization.html</loc>
+    <lastmod>2026-12-29T19:25:05.517Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kpuka.ca/resources/quarto_intro.html</loc>
+    <lastmod>2026-12-29T19:25:05.517Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kpuka.ca/resources/rct_design.html</loc>
+    <lastmod>2026-12-29T19:25:05.517Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kpuka.ca/resources/study_pilot_studies.html</loc>
+    <lastmod>2026-12-29T19:25:05.519Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kpuka.ca/resources/data_formatting.html</loc>
+    <lastmod>2026-12-29T19:25:05.282Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kpuka.ca/resources/study_case_reports.html</loc>
+    <lastmod>2026-12-29T19:25:05.519Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kpuka.ca/index.html</loc>
+    <lastmod>2026-12-29T19:25:05.243Z</lastmod>
   </url>
 </urlset>
