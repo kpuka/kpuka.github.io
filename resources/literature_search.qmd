@@ -189,6 +189,7 @@ Common academic databases include:
 - **CINAHL** for nursing and allied health research
 - **Scopus** for broad multidisciplinary research
 - **Web of Science** for broad multidisciplinary research and citation tracking
+- **Cochrane Central Register of Controlled Trials (CENTRAL)** for controlled trials and intervention research
 
 
 ::: {.callout-note}
