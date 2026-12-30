@@ -71,8 +71,6 @@ website:
               file: resources/study_pilot_studies.qmd
             - text: "Case Reports"
               file: resources/study_case_reports.qmd
-            - text: "Systematic Reviews"
-              file: resources/study_systematic_reviews.qmd
         - section: "Regressions"
           contents:
             - text: "Linear Regression"

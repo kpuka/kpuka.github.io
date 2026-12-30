@@ -30,7 +30,7 @@ Typically used to explore an unfamiliar topic, understand key concepts, identify
 <small> 
 **Goal:** Answer a focused question using a systematic approach.
 <br><br>
-Typically used to inform research proposals, grant applications and manuscripts by identifying relevant studies, establishing what is already known, and situating new research within the existing evidence.
+Typically used to inform research proposals, grant applications and manuscripts; establish what is known and situate new research.
 </small>
 
 :::
@@ -60,7 +60,9 @@ The purpose of the informal search is to get familiar with a topic without inves
 
 ### Start with an informal search
 
-<a href="https://scholar.google.ca/" target="_blank">Google Scholar</a> and <a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank">PubMed</a> are useful starting points for exploring academic literature. 
+<a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank">PubMed</a> and <a href="https://scholar.google.ca/" target="_blank">Google Scholar</a> are useful starting points for exploring academic literature. 
+
+![](/resources/files/literature_search/Slide13.JPG){width=80%} <br> 
 
 Some practical tips:
 
@@ -72,9 +74,11 @@ Some practical tips:
 - Use *Cited by* to find more recent articles referencing a relevant paper.
 - Examine the reference lists of relevant articles to identify earlier research.
 
+::: {.callout-tip}
+# Key point
 Don't just read the first few search results. Look for review papers and foundational articles that help you understand the broader research landscape.
+:::
 
-![](/resources/files/literature_search/Slide13.JPG) <br> 
 
 
 ### AI tools can be a useful aid
@@ -116,7 +120,7 @@ These outputs provide the foundation for a more structured literature search.
 
 A structured search builds on what you learned during the informal search. You should now have a better understanding of the topic, the terminology used in the literature, and the types of studies that may be relevant.
 
-The next step is to turn this initial understanding into a focused research question and a planned search strategy. This makes the search more transparent, consistent and reproducible.
+The next step is to turn this initial understanding into a focused research question and a systematic search strategy. This makes the search more transparent, consistent and reproducible.
 
 A structured search generally involves:
 
@@ -162,7 +166,7 @@ What is the impact of psychological interventions on the quality of life and men
 
 | Component | Description | Example |
 |:---|:-----|:------|
-| **P – Population** | Who are you interested in studying? | Children with neurological and neurodevelopmental disorders (NNDDs) |
+| **P – Population** | Who are you interested in? | Children with neurological and neurodevelopmental disorders (NNDDs) |
 | **I – Intervention** <br> or *Exposure* | What intervention or exposure are you interested in? | Psychological interventions |
 | **C – Comparison** | What are you comparing the intervention against? | Usual care, no intervention, waitlist, or another intervention |
 | **O – Outcomes** | What outcomes are you interested in? | Quality of life, anxiety, depressive symptoms, behaviour problems, self-efficacy and resilience |
@@ -185,7 +189,6 @@ Common academic databases include:
 - **CINAHL** for nursing and allied health research
 - **Scopus** for broad multidisciplinary research
 - **Web of Science** for broad multidisciplinary research and citation tracking
-- **CENTRAL** for controlled trials and intervention research
 
 
 ::: {.callout-note}
@@ -220,7 +223,7 @@ For each component of the PICOS, think about:
 
 #### **3.1 Keywords**
 
-Keyword searching uses words and phrases that appear in the title, abstract or other searchable fields of an article (such as the keywords section).
+Keyword searching identifies words and phrases that appear in the title, abstract or other searchable fields of an article (such as the keywords section).
 
 Authors describe ideas differently, so list synonyms for each PICOS concept, then expand and combine them as follows.
 
@@ -290,7 +293,7 @@ The next section shows an alternative approach to search for subject headings in
 | **Outcome** | `exp Quality of Life/ OR exp depression/ OR exp anxiety/ OR exp self efficacy/ OR exp Resilience, Psychological/ OR exp Problem Behavior/` | `exp Quality of Life/ OR exp depression/ OR exp anxiety/ OR exp psychological resilience/ OR exp Problem Behavior/` |
 | **Study design** | `exp Randomized Controlled Trial/ OR Non-Randomized Controlled Trials as Topic` | `exp Randomized Controlled Trial/ OR exp quasi experimental study/` |
 
-*Note: The `exp` notation indicates an exploded subject heading, meaning that narrower terms within the subject-heading hierarchy are also included. Search syntax varies across databases.*
+*Note: The `exp` notation indicates an exploded subject heading, meaning that narrower terms within the subject-heading hierarchy are also included. The trailing “/” is a database-specific notation to indicate it is a subject headings. Also note that the terms vary across databases.*
 
 
 ### 4. Run the search in relevant databases  {#run-search}
@@ -335,7 +338,7 @@ The next section shows an alternative approach to search for subject headings in
 Once you have collected your search results, decide which studies are relevant. For a grant application or manuscript, you can scan the results, and download and read the most relevant papers. For a more rigorous search, work in three steps:
 
 1. **Remove duplicates** using software such as Zotero, EndNote or Covidence.
-2. **Screen titles and abstracts** against your PICOS criteria, removing clearly unrelated studies. If unsure, keep the study.
+2. **Screen titles and abstracts** against your PICOS, removing clearly unrelated studies. If unsure, keep the study.
 3. **Screen full texts** to confirm each study meets all inclusion criteria. For example, a study of a psychological intervention in children with autism may not measure any of your outcomes of interest.
 
 
@@ -416,7 +419,6 @@ Not all relevant research is published in academic journals. Searching grey lite
 - **Conference proceedings:** abstracts from relevant scientific meetings, many of which are indexed in EMBASE.
 - **Preprint servers:** medRxiv and PsyArXiv. These studies have usually not been peer reviewed, so interpret them with caution.
 - **Organization and government websites:** reports from health agencies and research organizations. The *Grey Matters* checklist from Canada's Drug Agency (formerly CADTH) can help guide this search.
-- **Experts and study authors:** ask about unpublished, ongoing or missed studies.
 
 Record where and when you searched, the terms you used and what you found, so this part of the search is as transparent as your database searches.
 
