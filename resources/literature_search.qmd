@@ -7,7 +7,7 @@ Doing a literature search is an important part of developing a research question
 This tutorial walks through the process of conducting a literature search, from exploring a topic and refining a research question to developing a search strategy and identifying relevant studies. It also introduces the additional rigour required for a systematic review.
 
 
-## Literature research is a continuum
+## Literature search is a continuum
 
 There are different levels of rigour when searching and reviewing the literature. The appropriate approach depends on the purpose of the research.
 
